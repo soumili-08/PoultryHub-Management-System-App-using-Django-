@@ -1,0 +1,164 @@
+{% extends 'base.html' %}
+{% block title %}Poultry Utensils{% endblock %}
+
+{% block content %}
+<h2 class="text-center mb-4">🐓 Poultry Utensils & Equipment</h2>
+
+<div class="row">
+
+    <!-- Poultry Feeder -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Feeder" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Feeder</h5>
+                <p class="card-text">Durable feeder designed to minimize feed wastage and ensure uniform feeding.</p>
+                <p><strong>Price: ₹450</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Poultry Feeder' 450 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Poultry Drinker -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Drinker" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Drinker</h5>
+                <p class="card-text">Ensures clean and continuous water supply without spillage.</p>
+                <p><strong>Price: ₹380</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Poultry Drinker' 380 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Brooder Heating Lamp -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Brooder+Lamp" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Brooder Heating Lamp</h5>
+                <p class="card-text">Provides heat for chicks during early development.</p>
+                <p><strong>Price: ₹1200</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Brooder Heating Lamp' 1200 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nest Box -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Nest+Box" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Nest Box</h5>
+                <p class="card-text">Safe and comfortable space for hens to lay eggs.</p>
+                <p><strong>Price: ₹950</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Nest Box' 950 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Roosting Bars -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Roosting+Bars" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Roosting Bars</h5>
+                <p class="card-text">Allows chickens to rest comfortably above the ground.</p>
+                <p><strong>Price: ₹600</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Roosting Bars' 600 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Poultry Transport Cage -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Transport+Cage" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Transport Cage</h5>
+                <p class="card-text">Strong crate for safe transportation of poultry.</p>
+                <p><strong>Price: ₹1550</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Poultry Transport Cage' 1550 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Automatic Egg Incubator -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Incubator" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Automatic Egg Incubator</h5>
+                <p class="card-text">Maintains temperature and humidity.</p>
+                <p><strong>Price: ₹8500</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Automatic Egg Incubator' 8500 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vaccination Syringe Kit -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Vaccination+Kit" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Vaccination Syringe Kit</h5>
+                <p class="card-text">Used for accurate vaccine application.</p>
+                <p><strong>Price: ₹450</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Vaccination Syringe Kit' 450 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cleaning Shovel & Tools -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Cleaning+Tools" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Cleaning Shovel & Tools Set</h5>
+                <p class="card-text">Removes manure and litter efficiently.</p>
+                <p><strong>Price: ₹900</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Cleaning Shovel & Tools Set' 900 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Poultry Fogger -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Fogger" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Fogger</h5>
+                <p class="card-text">Sprays mist for cooling & disinfection.</p>
+                <p><strong>Price: ₹3200</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Poultry Fogger' 3200 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thermo–Hygrometer -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Thermo+Hygrometer" class="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Thermo–Hygrometer</h5>
+                <p class="card-text">Measures temperature & humidity.</p>
+                <p><strong>Price: ₹650</strong></p>
+                <a href="#" class="btn btn-success w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Thermo–Hygrometer' 650 'Utensils' %}" class="btn btn-primary w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

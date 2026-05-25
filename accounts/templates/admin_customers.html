@@ -1,0 +1,23 @@
+{% extends 'admin_base.html' %}
+{% block title %}Customers{% endblock %}
+{% block content %}
+
+<h2>Customers 👥</h2>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-secondary">
+        <tr>
+            <th>Username</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+
+    {% for user in customers %}
+    <tr>
+        <td>{{ user.username }}</td>
+        <td>{{ user.email }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

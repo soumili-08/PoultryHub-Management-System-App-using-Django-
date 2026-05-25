@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+{% block title %}Poultry Medicines{% endblock %}
+
+{% block content %}
+<h2 class="text-center mb-4">💊 Poultry Medicines</h2>
+
+
+<div class="row">
+
+    <!-- 1. Amoxicillin -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Amoxicillin">
+            <div class="card-body">
+                <h5 class="card-title">Amoxicillin</h5>
+                <p class="card-text"><strong>Category:</strong> Antibiotic<br>
+                    Treats bacterial infections and improves survival rate.</p>
+                <p class="card-text"><strong>Price:</strong> ₹250</p>
+                <a href="{% url 'add_to_cart' 'Amoxicillin' 250 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Amprolium -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Amprolium">
+            <div class="card-body">
+                <h5 class="card-title">Amprolium</h5>
+                <p class="card-text"><strong>Category:</strong> Anticoccidial<br>
+                    Prevents & treats coccidiosis and improves gut health.</p>
+                <p class="card-text"><strong>Price:</strong> ₹180</p>
+                <a href="{% url 'add_to_cart' 'Amprolium' 180 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Albendazole -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Albendazole">
+            <div class="card-body">
+                <h5 class="card-title">Albendazole</h5>
+                <p class="card-text"><strong>Category:</strong> Dewormer<br>
+                    Eliminates internal worms for better growth & feed absorption.</p>
+                <p class="card-text"><strong>Price:</strong> ₹220</p>
+                <a href="{% url 'add_to_cart' 'Albendazole' 220 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Vitamin ADE -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Vitamin ADE">
+            <div class="card-body">
+                <h5 class="card-title">Vitamin ADE Supplement</h5>
+                <p class="card-text"><strong>Category:</strong> Supplements<br>
+                    Boosts growth, immunity & egg quality.</p>
+                <p class="card-text"><strong>Price:</strong> ₹300</p>
+                <a href="{% url 'add_to_cart' 'Vitamin ADE Supplement' 300 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Poultry Probiotics -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Probiotics">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Probiotics</h5>
+                <p class="card-text"><strong>Category:</strong> Probiotics<br>
+                    Improves digestion and gut health organically.</p>
+                <p class="card-text"><strong>Price:</strong> ₹350</p>
+                <a href="{% url 'add_to_cart' 'Poultry Probiotics' 350 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. Electrolytes -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top med-img" alt="Electrolytes">
+            <div class="card-body">
+                <h5 class="card-title">Electrolytes + Glucose</h5>
+                <p class="card-text"><strong>Category:</strong> Electrolytes<br>
+                    Helps during heat stress, dehydration & transport stress.</p>
+                <p class="card-text"><strong>Price:</strong> ₹200</p>
+                <a href="{% url 'add_to_cart' 'Electrolytes + Glucose' 200 'Medicine' %}" class="btn btn-success w-100 mb-2">🛒 Add to Cart</a>
+                <a href="#" class="btn btn-primary w-100">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

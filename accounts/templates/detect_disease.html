@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}AI Disease Detection{% endblock %}
+{% block content %}
+<div class="container text-center mt-4">
+  <h2>🐔 AI Poultry Disease Detection</h2>
+  <p>Upload a chicken photo and get instant health advice</p>
+
+  <form method="POST" enctype="multipart/form-data" class="mt-4">
+    {% csrf_token %}
+    {{ form.as_p }}  
+    <button type="submit" class="btn btn-success">Analyze</button>
+  </form>
+
+  {% if result %}
+    <div class="card mt-4 mx-auto" style="max-width:600px;">
+      {% if result.image_url %}
+        <img src="{{ result.image_url }}" class="card-img-top" alt="uploaded">
+      {% endif %}
+      <div class="card-body">
+        <h5 class="card-title">Prediction: <strong>{{ result.label }}</strong></h5>
+        <p>Confidence: {{ result.confidence }}%</p>
+        <p><strong>Recommended:</strong> {{ result.vaccine }}</p>
+        <p>{{ result.advice }}</p>
+      </div>
+    </div>
+  {% endif %}
+</div>
+{% endblock %}

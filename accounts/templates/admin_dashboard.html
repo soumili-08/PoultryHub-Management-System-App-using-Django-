@@ -1,0 +1,35 @@
+{% extends 'admin_base.html' %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+
+<h2>Welcome Back Admin 👋</h2>
+
+<div class="row mt-4">
+
+    <div class="col-md-4">
+        <div class="card shadow p-4">
+            <h4>Total Products</h4>
+            <h2>{{ total_products }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow p-4">
+            <h4>Total Customers</h4>
+            <h2>{{ total_customers }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow p-4">
+            <h4>Total Sales</h4>
+            <h2>{{ total_sales }}</h2>
+        </div>
+    </div>
+</div>
+
+<h3 class="mt-5">📈 Sales Overview</h3>
+
+<img src="{{ chart_url }}" class="img-fluid">
+
+{% endblock %}

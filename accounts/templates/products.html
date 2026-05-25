@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Products - Poultry Farm{% endblock %}
+
+{% block content %}
+<h1 class="mb-4 text-center">🛒 Our Products</h1>
+
+<div class="row">
+    <!-- Broiler Chickens -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="{% static 'images/feed.jpg' %}" class="card-img-top" alt="Chickens">
+            <div class="card-body">
+                <h5 class="card-title">Feed</h5>
+                <p class="card-text">Healthy and high-quality broilers for your poultry farm.</p>
+                <a href="{% url 'feed' %}" class="btn btn-success w-100">View More</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Utensils -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="{% static 'images/utensils.jpg' %}" class="card-img-top" alt="Chickens" style="width: 300px; height: 280px; object-fit: cover; margin: auto;">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Utensils</h5>
+                <p class="card-text">Feeders, drinkers, and cleaning tools designed for easy farm maintenance.</p>
+                <a href="{% url 'utensils' %}" class="btn btn-success w-100">View More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Medicines -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="{% static 'images/medicines.jpg' %}" class="card-img-top" alt="Chickens"style="width: 300px; height: 280px; object-fit: cover; margin: auto;">
+            <div class="card-body">
+                <h5 class="card-title">Poultry Medicines</h5>
+                <p class="card-text">Essential antibiotics, vitamins, and supplements to keep your flock healthy.</p>
+                <a href="{% url 'medicines' %}" class="btn btn-success w-100">View More</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

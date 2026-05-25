@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+
+{% block title %}My Cart{% endblock %}
+{% block content %}
+<h2 class="text-center mb-4">🛒 My Cart</h2>
+
+{% if cart %}
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price (₹)</th>
+            <th>Quantity</th>
+            <th>Subtotal (₹)</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for name, item in cart.items %}
+        <tr>
+            <td>{{ name }}</td>
+            <td>{{ item.category }}</td>
+            <td>{{ item.price }}</td>
+            <td>
+                <input type="number" min="1" value="{{ item.quantity }}" class="form-control quantity-input" data-name="{{ name }}">
+            </td>
+            <td class="subtotal">
+                {% widthratio item.price item.quantity 1 %}
+            </td>
+            <td>
+                <a href="{% url 'remove_from_cart' name %}" class="btn btn-danger btn-sm">Remove</a>
+            </td>
+        </tr>
+        {% endfor %}
+        <tr>
+            <td colspan="4" class="text-end"><strong>Total:</strong></td>
+            <td colspan="2" id="cart-total"><strong>₹{{ total }}</strong></td>
+        </tr>
+    </tbody>
+</table>
+<a href="#" class="btn btn-success">Proceed to Checkout</a>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function(){
+    $('.quantity-input').on('change', function(){
+        var name = $(this).data('name');
+        var quantity = $(this).val();
+        var row = $(this).closest('tr');
+        $.ajax({
+            url: "{% url 'update_cart_quantity' %}",
+            method: "POST",
+            data: {
+                'name': name,
+                'quantity': quantity,
+                'csrfmiddlewaretoken': '{{ csrf_token }}'
+            },
+            success: function(response){
+                if(response.success){
+                    // Update subtotal for this row
+                    var price = parseFloat(row.find('td:nth-child(3)').text());
+                    row.find('.subtotal').text(price * quantity);
+                    // Update total
+                    $('#cart-total').html('₹' + response.total);
+                }
+            }
+        });
+    });
+});
+</script>
+
+{% else %}
+<p class="text-center">Your cart is empty.</p>
+{% endif %}
+{% endblock %}

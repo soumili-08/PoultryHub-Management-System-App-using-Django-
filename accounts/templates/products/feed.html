@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+{% block title %}Feed{% endblock %}
+
+{% block content %}
+<h2 class="text-center mb-4">🐥 Chickens Feed</h2>
+
+
+<div class="row">
+
+    <!-- 1. Broiler Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Broiler Feed">
+            <div class="card-body">
+                <h5 class="card-title">Broiler Feed</h5>
+                <p class="card-text">High-protein feed for rapid growth and strong muscle development.</p>
+                <h6 class="text-success">Price: ₹1,250 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Broiler Feed' 1250 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Layer Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Layer Feed">
+            <div class="card-body">
+                <h5 class="card-title">Layer Feed</h5>
+                <p class="card-text">With high calcium for increased egg production & improved shell quality.</p>
+                <h6 class="text-success">Price: ₹1,150 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Layer Feed' 1150 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Broiler Breeder Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Broiler Breeder Feed">
+            <div class="card-body">
+                <h5 class="card-title">Broiler Breeder Feed</h5>
+                <p class="card-text">Balanced nutrition to improve fertility and hatchability in parent stock.</p>
+                <h6 class="text-success">Price: ₹1,380 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Broiler Breeder Feed' 1380 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Layer Breeder Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Layer Breeder Feed">
+            <div class="card-body">
+                <h5 class="card-title">Layer Breeder Feed</h5>
+                <p class="card-text">Supports fertility & high-quality chick production in breeding hens.</p>
+                <h6 class="text-success">Price: ₹1,320 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Layer Breeder Feed' 1320 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Flock Raiser -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Flock Raiser Feed">
+            <div class="card-body">
+                <h5 class="card-title">Flock Raiser Feed</h5>
+                <p class="card-text">For mixed flock of young birds transitioning to maturity.</p>
+                <h6 class="text-success">Price: ₹1,190 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Flock Raiser Feed' 1190 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. Game Bird Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Game Bird Feed">
+            <div class="card-body">
+                <h5 class="card-title">Game Bird Feed</h5>
+                <p class="card-text">High-energy feed for turkeys, quails, pheasants & high-performance poultry.</p>
+                <h6 class="text-success">Price: ₹1,480 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Game Bird Feed' 1480 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Fermented Feed -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Fermented Feed">
+            <div class="card-body">
+                <h5 class="card-title">Fermented Feed</h5>
+                <p class="card-text">Probiotic-rich soaked grains for strong gut health & immunity.</p>
+                <h6 class="text-success">Price: ₹980 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Fermented Feed' 980 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. Cracked Corn -->
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top feed-img" alt="Cracked Corn Feed">
+            <div class="card-body">
+                <h5 class="card-title">Cracked Corn</h5>
+                <p class="card-text">Energy booster & winter feed — not a complete nutritional diet.</p>
+                <h6 class="text-success">Price: ₹820 / 50 kg</h6>
+                <a href="#" class="btn btn-primary w-100 mb-2">Buy Now</a>
+                <a href="{% url 'add_to_cart' 'Cracked Corn' 820 'Feed' %}" class="btn btn-warning w-100">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
