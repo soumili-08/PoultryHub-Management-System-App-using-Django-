@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}🏠Home - Poultry Farm{% endblock %}
+
+{% block content %}
+
+<!-- FULL-WIDTH HERO IMAGE -->
+<div style="width: 100%; overflow: hidden;">
+    <img src="{% static 'images/home.jpg' %}" 
+         style="width: 100%; height: 350px; object-fit: cover; border-radius: 0;">
+</div>
+
+<div class="text-center mt-4">
+    <h1>Welcome to Poultry Hub 🐓🪿</h1>
+    <p>Your one-stop shop for chickens, feed, utensils, and medicines.</p>
+    <a href="/products/" class="btn btn-success mt-3">Shop Now</a>
+</div>
+
+{% endblock %}
